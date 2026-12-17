@@ -3,23 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>하지혜 | 백엔드·데이터베이스 엔지니어</title>
-<meta name="description" content="측정하고, 좁히고, 고치고, 다시 확인하는 백엔드 개발자 하지혜의 포트폴리오.">
-<meta property="og:title" content="하지혜 | 백엔드·데이터베이스 엔지니어">
-<meta property="og:description" content="리스트 쿼리 75개→5개, 이미지 처리 5분→15초, 월 인프라비 98% 절감. 숫자로 확인한 개선 기록.">
+<title>하지혜 | Software Engineer</title>
+<meta name="description" content="데스크톱 애플리케이션부터 백엔드 시스템까지 개발, 배포 및 운영을 경험한 소프트웨어 엔지니어 하지혜의 포트폴리오.">
+<meta property="og:title" content="하지혜 | Software Engineer">
+<meta property="og:description" content="리스트 API 쿼리 75개→5개, 이미지 처리 5분→15초, 월 인프라 비용 98% 절감.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://annieha1002.github.io/">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 :root{
-  --ink:#1E2A36; --paper:#F4F6F8; --sheet:#FFFFFF; --blue:#2F5DA8; --teal:#1F8A85;
-  --line:#CDD5DC; --muted:#5A6977; --before:#B9C3CC;
+  --ink:#1F2433; --paper:#FBF5DF; --sheet:#FFFCF2; --blue:#1F3A73; --teal:#1F3A73;
+  --line:#E4D9B8; --muted:#6A6452; --before:#D8CDAE; --navy:#1F3A73;
   --measure: 40rem;
 }
 @media (prefers-color-scheme: dark){
-  :root{ --ink:#E3E9EE; --paper:#141B22; --sheet:#1B242D; --blue:#7FA6E6; --teal:#5CC2BC;
-         --line:#2E3A46; --muted:#93A2B0; --before:#3A4855; }
+  :root{ --ink:#EFEADB; --paper:#1B1A14; --sheet:#23211A; --blue:#9DB4EA; --teal:#9DB4EA;
+         --line:#3A3627; --muted:#AAA38C; --before:#4A4533; --navy:#2B4A8A; }
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -47,7 +47,7 @@ nav.links a:hover{color:var(--ink); text-decoration:underline}
 .now b{font-weight:700}
 
 /* method: a real sequence */
-.method{padding:0; display:grid; grid-template-columns:repeat(4,1fr); border-top:2px solid var(--ink); margin:8px 0 0}
+.method{padding:0; display:grid; grid-template-columns:repeat(4,1fr); border-top:2px solid var(--navy); margin:8px 0 0}
 .method li{list-style:none; padding:18px 18px 22px 0; border-right:1px solid var(--line)}
 .method li:last-child{border-right:0}
 .method li+li{padding-left:18px}
@@ -129,13 +129,13 @@ h2{font-size:1.9rem; letter-spacing:-.03em; line-height:1.3; margin:0 0 10px; fo
 @media (max-width:760px){ .facts{grid-template-columns:1fr; gap:8px} }
 
 /* download */
-.download{margin:80px 0 0; padding:40px; background:var(--ink); color:var(--paper)}
-.download h2{color:var(--paper)}
-.download p{color:color-mix(in srgb, var(--paper) 75%, transparent); margin:0 0 24px}
+.download{margin:80px 0 0; padding:40px; background:var(--navy); color:#FBF5DF}
+.download h2{color:#FBF5DF}
+.download p{color:#E9E1C6; margin:0 0 24px}
 .btns{display:flex; gap:12px; flex-wrap:wrap}
-.btn{display:inline-block; padding:12px 20px; font-weight:700; text-decoration:none; border:2px solid var(--paper); color:var(--paper)}
-.btn.primary{background:var(--paper); color:var(--ink)}
-.btn:hover{background:var(--teal); border-color:var(--teal); color:#fff}
+.btn{display:inline-block; padding:12px 20px; font-weight:700; text-decoration:none; border:2px solid #FBF5DF; color:#FBF5DF}
+.btn.primary{background:#FBF5DF; color:#1F3A73}
+.btn:hover{background:#F2C94C; border-color:#F2C94C; color:#1F2433}
 footer{padding:28px 0 48px; font-size:.9rem; color:var(--muted)}
 
 /* mobile readability */
@@ -172,6 +172,59 @@ footer{padding:28px 0 48px; font-size:.9rem; color:var(--muted)}
   .badge{margin:6px 0 4px}
   .download{margin-top:56px; padding:28px 20px}
 }
+
+/* content v2 */
+.sr-only{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap}
+.hero h1{margin-bottom:14px}
+.langs-line{font-size:1.25rem!important; font-weight:700; color:var(--ink)!important; margin:0 0 6px!important}
+.focus{font-size:.95rem!important; color:var(--blue)!important; margin:0 0 28px!important}
+.hero .prose p{margin:0 0 12px}
+.hero .intro{color:var(--ink); font-weight:600}
+.method-sec{padding-top:0}
+.method li{display:block}
+.method .step{display:block; margin-bottom:4px}
+.method strong small{display:block; font-size:.8rem; font-weight:500; color:var(--muted); letter-spacing:0; margin-top:1px}
+h2 small{display:block; font-size:.9rem; font-weight:500; color:var(--muted); letter-spacing:0; margin-top:4px}
+.row h3 small.proj{color:var(--blue); font-weight:700; margin-top:6px}
+.delta small{font-size:.85rem}
+.timeline .role{margin:4px 0 0; color:var(--muted); font-size:.95rem; line-height:1.55}
+.timeline ul li b{display:block; font-weight:700}
+.timeline ul li{margin:10px 0}
+.decisions td:nth-child(3){line-height:1.6}
+.projects p{margin:0 0 8px}
+.projects .meta{line-height:1.55}
+.projects .tags{margin-top:10px}
+.projects .tags b{color:var(--ink); font-weight:600; margin-right:6px}
+.tools{font-weight:700; margin:0 0 8px}
+.ai{display:grid; grid-template-columns:1fr 1fr; gap:0 40px; margin:0}
+.ai > div, .stack-grid > div, .edu > div{padding:16px 0; border-top:1px solid var(--line)}
+.ai dt, .stack-grid dt, .edu dt{font-weight:700}
+.ai dd, .stack-grid dd, .edu dd{margin:4px 0 0; color:var(--muted); line-height:1.6}
+.minor{font-size:1.05rem; margin:8px 0 12px}
+.lang-table{width:100%; border-collapse:collapse; background:var(--sheet); border:1px solid var(--line); margin-bottom:36px; font-size:.97rem}
+.lang-table th, .lang-table td{text-align:left; padding:12px 16px; border-bottom:1px solid var(--line); vertical-align:top}
+.lang-table thead th{font-size:.88rem; color:var(--muted); font-weight:600}
+.lang-table td:first-child{font-weight:700; white-space:nowrap}
+.stack-grid{display:grid; grid-template-columns:1fr 1fr 1fr; gap:0 32px; margin:0}
+.edu{display:grid; grid-template-columns:1fr 1fr; gap:0 40px; margin:0}
+.download .docs{line-height:1.8}
+footer .contact-title{font-size:1.1rem; margin:0 0 8px; color:var(--ink)}
+footer p{margin:2px 0}
+@media (max-width:760px){
+  .ai, .edu{grid-template-columns:1fr}
+  .stack-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:600px){
+  .langs-line{font-size:1.1rem!important}
+  .focus{font-size:.88rem!important; line-height:1.6}
+  .method li, .method li+li, .method li:nth-child(3){display:grid; grid-template-columns:2rem 1fr; gap:6px}
+  .method .step{margin:0}
+  .method strong small{display:inline; margin-left:6px}
+  .method span{display:block; margin-top:2px}
+  .stack-grid{grid-template-columns:1fr}
+  .lang-table td:first-child{white-space:normal; width:6.5rem}
+  .lang-table th, .lang-table td{padding:10px 12px}
+}
 </style>
 </head>
 <body>
@@ -182,203 +235,253 @@ footer{padding:28px 0 48px; font-size:.9rem; color:var(--muted)}
   <nav class="links" aria-label="바로가기">
     <a href="#impact">성과</a>
     <a href="#experience">경력</a>
-    <a href="#decisions">기술 결정</a>
+    <a href="#decisions">의사결정</a>
     <a href="#projects">프로젝트</a>
+    <a href="#ai">AI</a>
     <a href="career/resume.pdf">이력서 PDF</a>
   </nav>
 </header>
 
 <main>
 <section class="hero" aria-labelledby="hero-title">
-  <h1 id="hero-title">운영할 수 있는 서비스를 만듭니다. 먼저 재고, 고친 뒤 다시 잽니다.</h1>
+  <h1 id="hero-title">Software Engineer</h1>
+  <p class="langs-line">C++ · Java · Python · SQL</p>
+  <p class="focus">Backend Engineering | Database | System Architecture | Performance Optimization | AI-Assisted Development</p>
   <div class="prose">
-    <p>스타트업에서 C++/Qt 데스크톱 앱을 혼자 만들고, B2B SaaS 백엔드를 혼자 설계·운영했습니다. 그 뒤 팀 리더로 MSA와 분산 락을 다뤘습니다.</p>
-    
+    <p class="intro">데스크톱 애플리케이션부터 백엔드 시스템까지 개발, 배포 및 운영을 경험한 소프트웨어 엔지니어입니다.</p>
+    <p>C++/Qt 기반 데스크톱 애플리케이션을 단독 개발하고, Java/Spring Boot 기반 B2B SaaS의 백엔드 설계와 인프라 운영을 담당했습니다. 이후 MSA 환경의 서비스 설계, 이벤트 기반 아키텍처, 분산 환경의 데이터 정합성과 동시성 제어를 경험했습니다.</p>
+    <p>Claude Code, Codex, GitHub Copilot 등 AI 개발 도구를 활용하며, 성능과 안정성, 유지보수성을 고려한 시스템 설계와 검증을 중요하게 생각합니다.</p>
   </div>
-  <div class="now"><b>지금</b> SAP Labs Korea에서 근무 중입니다.</div>
+  <div class="now"><b>현재</b> SAP Labs Korea에서 근무하고 있습니다.</div>
 </section>
 
-<section aria-labelledby="method-title" style="padding-top:0">
-  <h2 id="method-title" class="sr-only" style="position:absolute;left:-9999px">일하는 순서</h2>
+<section aria-labelledby="method-title" class="method-sec">
+  <h2 id="method-title" class="sr-only">개발 방식</h2>
   <ol class="method">
-    <li><span class="step">1</span><strong>측정</strong><span>계측부터. API별 쿼리 수와 응답 시간을 먼저 찍음</span></li>
-    <li><span class="step">2</span><strong>좁히기</strong><span>숫자로 원인을 한두 곳까지 좁힘</span></li>
-    <li><span class="step">3</span><strong>변경</strong><span>대안을 비교해서 고르고, 고친 이유를 남김</span></li>
-    <li><span class="step">4</span><strong>재측정</strong><span>같은 조건으로 다시 재서 정말 나아졌는지 확인함</span></li>
+    <li><span class="step">01</span><div><strong>측정 <small>Measurement</small></strong><span>API 응답 시간, 쿼리 실행 횟수 등 문제 분석에 필요한 지표를 수집합니다.</span></div></li>
+    <li><span class="step">02</span><div><strong>분석 <small>Analysis</small></strong><span>수집한 지표와 코드, 시스템 구조를 바탕으로 병목 구간과 문제의 원인을 파악합니다.</span></div></li>
+    <li><span class="step">03</span><div><strong>개선 <small>Improvement</small></strong><span>기술적 대안과 적용 비용, 운영 복잡도를 비교하고 의사결정의 근거를 기록합니다.</span></div></li>
+    <li><span class="step">04</span><div><strong>검증 <small>Validation</small></strong><span>동일한 조건에서 다시 측정하여 개선 효과를 확인합니다.</span></div></li>
   </ol>
 </section>
 
 <section id="impact" aria-labelledby="impact-title">
-  <h2 id="impact-title">숫자로 확인한 개선</h2>
-  <p class="lede prose">회색 막대가 개선 전, 청록 막대가 개선 후입니다. 길이는 실제 비율 그대로입니다.</p>
-
+  <h2 id="impact-title">주요 개선 성과 <small>Performance &amp; Optimization</small></h2>
+  <p class="lede prose">회색 막대는 개선 전, 남색 막대는 개선 후의 측정값을 나타냅니다. 막대의 길이는 실제 측정값의 비율을 반영합니다.</p>
   <div class="ledger">
     <div class="row">
-      <h3>리스트 API 쿼리 수<small>REAT · JOIN FETCH와 Redis 캐시</small></h3>
-      <div class="bars" role="img" aria-label="쿼리 75개에서 5개로">
+      <h3>리스트 API 쿼리 수<small class="proj">REAT</small><small>JOIN FETCH를 활용한 N+1 문제 개선 및 Redis 캐시 적용</small></h3>
+      <div class="bars" role="img" aria-label="75개에서 5개로 93% 감소">
         <div class="bar before" style="--w:100%"><i></i><em>75개</em></div>
         <div class="bar after" style="--w:6.7%"><i></i><em>5개</em></div>
       </div>
-      <div class="delta">−93%<small>쿼리 수</small></div>
+      <div class="delta">93%<small>감소</small></div>
     </div>
     <div class="row">
-      <h3>이미지 20장 처리 시간<small>REAT · Lambda 분리와 병렬 처리</small></h3>
-      <div class="bars" role="img" aria-label="5분에서 15초로">
+      <h3>이미지 20장 처리 시간<small class="proj">REAT</small><small>이미지 처리 로직의 Lambda 분리 및 병렬 처리</small></h3>
+      <div class="bars" role="img" aria-label="5분에서 15초로 95% 단축">
         <div class="bar before" style="--w:100%"><i></i><em>5분</em></div>
         <div class="bar after" style="--w:5%"><i></i><em>15초</em></div>
       </div>
-      <div class="delta">−95%<small>처리 시간</small></div>
+      <div class="delta">95%<small>단축</small></div>
     </div>
     <div class="row">
-      <h3>검색 평균 응답<small>고글에듀 · pg_trgm GIN 인덱스, 117,000건</small></h3>
-      <div class="bars" role="img" aria-label="726밀리초에서 163밀리초로">
+      <h3>검색 API 평균 응답 시간<small class="proj">고글에듀</small><small>117,000건의 데이터를 대상으로 PostgreSQL pg_trgm GIN 인덱스 적용</small><small>p99 응답 시간: 1,654ms → 408ms</small></h3>
+      <div class="bars" role="img" aria-label="726밀리초에서 163밀리초로 77% 단축">
         <div class="bar before" style="--w:100%"><i></i><em>726ms</em></div>
-        <div class="bar after" style="--w:22.5%"><i></i><em>163ms (p99 1,654 → 408ms)</em></div>
+        <div class="bar after" style="--w:22.5%"><i></i><em>163ms</em></div>
       </div>
-      <div class="delta">−77%<small>평균 응답</small></div>
+      <div class="delta">77%<small>단축</small></div>
     </div>
     <div class="row">
-      <h3>월 인프라 비용<small>REAT · AWS에서 GCP로 무손실 이전</small></h3>
-      <div class="bars" role="img" aria-label="월 150만원에서 3만원으로">
-        <div class="bar before" style="--w:100%"><i></i><em>150만원</em></div>
-        <div class="bar after" style="--w:2%"><i></i><em>3만원</em></div>
+      <h3>월 인프라 비용<small class="proj">REAT</small><small>AWS에서 GCP로 데이터 손실 없이 인프라 이전</small></h3>
+      <div class="bars" role="img" aria-label="월 150만 원에서 3만 원으로 98% 절감">
+        <div class="bar before" style="--w:100%"><i></i><em>150만 원</em></div>
+        <div class="bar after" style="--w:2%"><i></i><em>3만 원</em></div>
       </div>
-      <div class="delta">−98%<small>월 고정비</small></div>
+      <div class="delta">98%<small>절감</small></div>
     </div>
   </div>
 </section>
 
 <section id="experience" aria-labelledby="exp-title">
-  <h2 id="exp-title">경력</h2>
-  <p class="lede prose">총 2년 11개월. 언어와 환경은 바뀌었지만 일하는 방식은 같았습니다.</p>
+  <h2 id="exp-title">실무 경력 <small>Professional Experience</small></h2>
+  <p class="lede prose">약 3년간 데스크톱 애플리케이션과 백엔드 시스템을 개발하고 운영했습니다.</p>
   <ol class="timeline">
     <li class="current">
-      <div class="when">2026.12 –</div>
-      <h3>SAP Labs Korea <span>근무 중</span></h3>
+      <div class="when">2026.12 – 현재</div>
+      <h3>SAP Labs Korea</h3>
     </li>
     <li>
       <div class="when">2024.04 – 2025.09</div>
-      <h3>REAT <span>콘파파 · 이미지 피드백 B2B SaaS 백엔드 단독 설계·운영</span></h3>
+      <h3>REAT <span>콘파파</span></h3>
+      <p class="role">이미지 피드백 B2B SaaS<br>백엔드 설계·개발 및 서비스 운영 담당</p>
       <ul>
-        <li>Lambda 74개로 흩어진 구조를 Spring Boot 중앙 서버로 전환. 반대 의견에 3일짜리 PoC로 답함</li>
-        <li>빌링키 구독 결제: 신규·갱신·플랜 변경·쿠폰·재청구·다통화. 실패 시 보상 트랜잭션으로 원복</li>
-        <li>워크스페이스 멀티테넌시와 다층 권한, 권한 판단을 한 곳으로 모아 오류 재발 차단</li>
-        <li>Polling을 SSE로 바꾸고 Redis로 끊긴 알림 재전송, 수신 설정 7개 컬럼을 비트마스크 1개로</li>
-        <li>GitHub Actions + Jenkins CI/CD, React 어드민과 Looker Studio 지표 대시보드</li>
+        <li><b>서버 아키텍처 전환</b> 74개의 Lambda 함수로 구성된 서버리스 아키텍처를 Spring Boot 기반 서버로 전환했습니다. 3일간의 PoC를 통해 기술적 타당성을 검증하고 전환 방향을 결정했습니다.</li>
+        <li><b>구독 결제 시스템</b> 빌링키 기반 정기결제를 구현했습니다. 신규 결제, 구독 갱신, 플랜 변경, 쿠폰, 재청구 및 다통화 결제를 지원하며, 실패 상황에 대한 보상 트랜잭션을 구성했습니다.</li>
+        <li><b>멀티테넌시 및 접근 권한 관리</b> 워크스페이스 단위 멀티테넌시와 계층별 접근 권한을 설계했습니다. 분산되어 있던 권한 검증 로직을 공통화하여 일관성을 확보했습니다.</li>
+        <li><b>실시간 알림 시스템</b> Polling 기반 알림을 SSE로 전환하고 Redis를 활용한 미수신 알림 재전송을 구현했습니다. 7개 컬럼으로 관리하던 알림 수신 설정을 비트마스크로 통합했습니다.</li>
+        <li><b>인프라 및 운영 환경 구축</b> GitHub Actions와 Jenkins를 활용한 CI/CD 파이프라인을 구축했습니다. React 기반 관리자 페이지와 Looker Studio를 활용한 서비스 지표 대시보드를 개발했습니다.</li>
       </ul>
-      <div class="stack">Java, Spring Boot, PostgreSQL, Redis, AWS, GCP, Docker, Jenkins</div>
     </li>
     <li>
       <div class="when">2022.11 – 2024.03</div>
-      <h3>TOONDA <span>콘파파 · 웹툰 스토리보드 데스크톱 앱 단독 개발</span></h3>
+      <h3>TOONDA <span>콘파파</span></h3>
+      <p class="role">웹툰 스토리보드 제작용 데스크톱 애플리케이션<br>C++/Qt 기반 애플리케이션 단독 개발</p>
       <ul>
-        <li>변경 전후 값만 보관하는 값 스왑 방식으로 Undo/Redo 76개 동작을 같은 구조로</li>
-        <li>세로 수만 px 캔버스를 600px 청크로 나눠 병렬 합성하는 래스터 엔진</li>
-        <li>QThread 8개로 I/O 분리, 5분 주기 자동저장과 비정상 종료 복구</li>
-        <li>매니저 간 통신을 중계자 하나로 모아 시그널 연결 420개를 63개로</li>
+        <li><b>Undo/Redo 시스템</b> 변경 전후의 값만 보관하는 값 스왑 방식을 적용하여 76개 편집 동작의 Undo/Redo 로직을 공통 구조로 구현했습니다.</li>
+        <li><b>대용량 이미지 렌더링</b> 세로 수만 픽셀의 캔버스를 600px 단위 청크로 분할하고 병렬 합성하는 래스터 엔진을 구현했습니다.</li>
+        <li><b>비동기 I/O 및 데이터 복구</b> 8개의 QThread를 활용하여 I/O 작업을 분리했습니다. 5분 주기 자동저장 및 비정상 종료 시 작업 데이터 복구 기능을 구현했습니다.</li>
+        <li><b>컴포넌트 간 결합도 개선</b> 매니저 간 통신을 중계 객체로 통합하여 시그널 연결 수를 420개에서 63개로 줄였습니다.</li>
       </ul>
-      <div class="stack">C++, Qt, OpenGL, std::thread</div>
     </li>
   </ol>
 </section>
 
 <section id="decisions" aria-labelledby="dec-title">
-  <h2 id="dec-title">왜 그렇게 했는지</h2>
-  <p class="lede prose">대안을 나란히 놓고 고른 기록입니다. 밑줄이 최종 선택입니다.</p>
+  <h2 id="dec-title">기술적 의사결정 <small>Engineering Decisions</small></h2>
+  <p class="lede prose">기술을 선택할 때 성능뿐만 아니라 데이터 정합성, 구현 비용, 운영 복잡도와 서비스 규모를 함께 고려했습니다. 비교한 대안 중 최종적으로 선택한 기술에 밑줄을 표시합니다.</p>
   <table class="decisions">
-    <thead><tr><th scope="col">주제</th><th scope="col">대안</th><th scope="col">고른 이유</th></tr></thead>
+    <thead><tr><th scope="col">주제</th><th scope="col">비교한 대안</th><th scope="col">선택 이유</th></tr></thead>
     <tbody>
-      <tr><td>서버 구조</td><td class="alt">Lambda 74개 유지 / <span class="pick">Spring Boot 중앙 서버</span></td><td>정합성 문제와 콜드 스타트를 함께 해결</td></tr>
-      <tr><td>실시간 알림</td><td class="alt">Polling / WebSocket / <span class="pick">SSE</span></td><td>단방향 알림이면 충분하고 운영 부담이 작음</td></tr>
-      <tr><td>이미지 처리</td><td class="alt">서버 증설 / 고사양 인스턴스 / <span class="pick">Lambda 분리</span></td><td>불규칙하고 오래 걸리는 작업이라 독립 확장이 맞음</td></tr>
-      <tr><td>검색</td><td class="alt">B-Tree / Elasticsearch / FTS / <span class="pick">GIN + Trigram</span></td><td>별도 검색 인프라 없이 p99 408ms</td></tr>
-      <tr><td>동시성</td><td class="alt">비관적 락 / 낙관적 락 / <span class="pick">Redisson Watchdog</span></td><td>커넥션 점유와 충돌 실패 없이 중복 신청 차단</td></tr>
-      <tr><td>Redis 가용성</td><td class="alt">단일 / Cluster / Managed / <span class="pick">Sentinel</span></td><td>현재 규모에 맞는 복잡도로 자동 Failover</td></tr>
-      <tr><td>오프라인 정산</td><td class="alt">서버만 정산 / <span class="pick">기기 먼저, 서버가 확정</span></td><td>네트워크 없이도 보상을 보여 주고 같은 멱등키로 중복 지급 차단</td></tr>
+      <tr><td>서버 아키텍처</td><td class="alt">Lambda 74개 유지 / <span class="pick">Spring Boot 서버</span></td><td>데이터 정합성 관리와 Lambda 콜드 스타트 문제를 함께 개선하기 위해 Spring Boot 기반 서버로 전환했습니다.</td></tr>
+      <tr><td>실시간 알림</td><td class="alt">Polling / WebSocket / <span class="pick">SSE</span></td><td>서버에서 클라이언트로 전달하는 단방향 통신이 주된 요구사항이었기 때문에 운영 복잡도가 상대적으로 낮은 SSE를 선택했습니다.</td></tr>
+      <tr><td>이미지 처리</td><td class="alt">서버 증설 / 고사양 인스턴스 / <span class="pick">Lambda 분리</span></td><td>실행 시간이 길고 요청량의 편차가 큰 이미지 처리 작업을 별도로 분리하여 독립적으로 확장할 수 있도록 구성했습니다.</td></tr>
+      <tr><td>검색 시스템</td><td class="alt">B-Tree / Elasticsearch / FTS / <span class="pick">GIN + Trigram</span></td><td>별도의 검색 엔진을 도입하지 않고 PostgreSQL의 pg_trgm GIN 인덱스를 활용하여 p99 응답 시간을 408ms까지 개선했습니다.</td></tr>
+      <tr><td>동시성 제어</td><td class="alt">비관적 락 / 낙관적 락 / <span class="pick">Redisson 분산 락</span></td><td>DB 커넥션 점유와 동시 요청 충돌을 고려하여 Redisson 기반 분산 락을 적용했습니다. 예약 인원 초과 및 중복 신청을 방지하도록 설계했습니다.</td></tr>
+      <tr><td>Redis 고가용성</td><td class="alt">단일 / Cluster / Managed / <span class="pick">Sentinel</span></td><td>서비스 규모와 운영 복잡도를 고려하여 Redis Sentinel 기반 자동 Failover 환경을 구성했습니다.</td></tr>
+      <tr><td>오프라인 데이터 정합성</td><td class="alt">서버 단독 정산 / <span class="pick">클라이언트·서버 동일 정산</span></td><td>네트워크 연결 없이도 사용자에게 보상 결과를 제공할 수 있도록 클라이언트와 서버에 동일한 정산 로직을 적용했습니다. 동일한 멱등키를 사용하여 재전송 및 중복 지급을 방지하도록 설계했습니다.</td></tr>
     </tbody>
   </table>
 </section>
 
 <section id="projects" aria-labelledby="proj-title">
-  <h2 id="proj-title">퇴사 후 만든 것들</h2>
-  <p class="lede prose">팀 프로젝트와 사이드 프로젝트. 실제로 쓰이거나 출시를 앞둔 것 위주입니다.</p>
+  <h2 id="proj-title">프로젝트 <small>Selected Projects</small></h2>
+  <p class="lede prose">팀 프로젝트와 개인 프로젝트를 통해 분산 시스템, 동시성 제어, 데이터 처리 및 애플리케이션 개발 경험을 확장하고 있습니다.</p>
   <ul class="projects">
     <li>
-      <div><h3>나공주 키우기</h3><div class="meta">2026.09 – / 백엔드 설계, 2인</div><span class="badge">2027.03 출시 예정</span></div>
+      <div><h3>나공주 키우기</h3><div class="meta">2026.09 – 현재<br>2인 프로젝트 · 백엔드 설계 · 2027.03 출시 예정</div></div>
       <div>
-        <p>캐릭터를 키우는 집중 앱. 네트워크가 없어도 기기가 먼저 정산해 보여 주고, 서버가 같은 엔진으로 다시 정산해 확정합니다. 기기와 서버가 같은 멱등키를 만들어 재전송이나 두 기기 동시 달성에도 보상은 한 번만 지급됩니다.</p>
-        <div class="tags">Expo(React Native), TypeScript, PostgreSQL</div>
+        <p>집중 시간을 기반으로 캐릭터를 성장시키는 애플리케이션입니다.</p>
+        <p>오프라인 환경에서도 보상 결과를 확인할 수 있도록 클라이언트에서 먼저 정산하고, 서버에서 동일한 정산 로직을 실행하여 최종 결과를 확정하는 구조를 설계했습니다.</p>
+        <p>클라이언트와 서버에서 동일한 멱등키를 생성하여 요청 재전송이나 여러 기기에서의 동시 달성으로 인해 보상이 중복 지급되는 문제를 방지하도록 구성했습니다.</p>
+        <div class="tags"><b>주요 기술적 과제</b> Offline-First, Idempotency, Data Consistency</div>
       </div>
     </li>
     <li>
-      <div><h3>Lead Finder</h3><div class="meta">2026.08 – 2026.09 / 단독 개발</div><span class="badge">v3.37 배포</span></div>
+      <div><h3>Lead Finder</h3><div class="meta">2026.08 – 2026.09<br>단독 개발 · v3.37 배포</div></div>
       <div>
-        <p>업종과 규모로 영업 후보 회사를 모으는 Windows·macOS 앱. 공공 API로 빈 정보를 채우고 사업자번호로 중복을 걸렀습니다. robots.txt로 막힌 사이트는 빼고 같은 원천을 공식 API로 받았습니다. 4주간 222커밋, 테스트 1,800여 개.</p>
-        <div class="tags">Python, Tkinter, PyInstaller, GitHub Actions</div>
+        <p>업종과 기업 규모를 기준으로 영업 대상 기업 정보를 수집하는 Windows·macOS 데스크톱 애플리케이션입니다.</p>
+        <p>공공 API를 활용하여 누락된 기업 정보를 보완하고 사업자등록번호를 기준으로 중복 데이터를 제거했습니다. robots.txt에 의해 수집이 제한된 사이트는 제외하고, 동일한 데이터를 제공하는 공식 API를 활용했습니다.</p>
+        <p>4주간 222회의 커밋과 1,800여 개의 테스트를 작성하며 개발 및 배포를 진행했습니다.</p>
+        <div class="tags"><b>주요 기술적 과제</b> Data Collection, Data Deduplication, API Integration, Automated Testing</div>
       </div>
     </li>
     <li>
-      <div><h3>고글에듀</h3><div class="meta">2026.04 – 2026.05 / 6인 팀 리더</div><span class="badge">최종 프로젝트 우수상</span></div>
+      <div><h3>고글에듀</h3><div class="meta">2026.04 – 2026.05<br>6인 팀 프로젝트 · 팀 리더 · 최종 프로젝트 우수상</div></div>
       <div>
-        <p>자격증·멘토링 예약 플랫폼. Redisson 분산 락으로 인원 초과와 중복 신청을 막고, Redis 3대와 Sentinel 3대로 자동 Failover를 구성했습니다. 검색은 GIN 트라이그램 인덱스로 77% 빨라졌습니다.</p>
-        <div class="tags">Spring Boot, PostgreSQL, Redis, Kafka, GCP, K6, Grafana</div>
+        <p>자격증 및 멘토링 예약 플랫폼입니다.</p>
+        <p>Redisson 기반 분산 락을 적용하여 동시 예약 요청으로 인한 인원 초과 및 중복 신청을 방지했습니다.</p>
+        <p>Redis 3대와 Sentinel 3대로 고가용성 환경을 구성하고 자동 Failover를 적용했습니다. PostgreSQL GIN 트라이그램 인덱스를 활용하여 검색 API의 평균 응답 시간을 77% 단축했습니다.</p>
+        <div class="tags"><b>주요 기술적 과제</b> Distributed Lock, Concurrency Control, High Availability, Query Optimization</div>
       </div>
     </li>
     <li>
-      <div><h3>팔로우미 배송</h3><div class="meta">2026.03 – 2026.04 / 6인 팀 리더</div></div>
+      <div><h3>팔로우미 배송</h3><div class="meta">2026.03 – 2026.04<br>6인 팀 프로젝트 · 팀 리더</div></div>
       <div>
-        <p>MSA 물류 배송 서비스. Kafka Outbox/Inbox를 공통 라이브러리로 만들어 모든 서비스에 적용했고, 쓰기는 JPA, 조회는 jOOQ로 나눴습니다.</p>
-        <div class="tags">Spring Boot, PostgreSQL, Kafka, jOOQ, Eureka, Docker</div>
+        <p>MSA 기반 물류 배송 관리 서비스입니다.</p>
+        <p>서비스 간 비동기 통신과 데이터 정합성 확보를 위해 Kafka 기반 Outbox/Inbox 패턴을 적용했습니다. 관련 로직을 공통 라이브러리로 구현하여 각 서비스에서 일관된 방식으로 사용할 수 있도록 구성했습니다.</p>
+        <p>데이터 쓰기에는 JPA를, 복잡한 조회에는 jOOQ를 사용하여 각각의 요구사항에 적합한 데이터 접근 방식을 적용했습니다.</p>
+        <div class="tags"><b>주요 기술적 과제</b> Microservices, Event-Driven Architecture, Outbox/Inbox, Data Consistency</div>
       </div>
     </li>
     <li>
-      <div><h3>Trobl</h3><div class="meta">2025.05 – 2025.11 / 백엔드, 어드민 웹</div><span class="badge">App Store 출시</span></div>
+      <div><h3>Trobl</h3><div class="meta">2025.05 – 2025.11<br>백엔드 및 관리자 웹 개발 · App Store 출시</div></div>
       <div>
-        <p>대화를 녹음해 분석해 주는 앱. 즉시·배치·예약 알림을 Redis 큐로 나누고, 몰리는 알림은 10분마다 사용자별 한 건으로 묶었습니다. Google·Kakao·Apple 로그인을 하나의 구조로 통합했습니다.</p>
-        <div class="tags">Spring Boot, PostgreSQL, Redis, Firebase, GCP, React</div>
+        <p>사용자의 대화를 녹음하고 분석하는 모바일 애플리케이션입니다.</p>
+        <p>즉시·배치·예약 알림을 Redis 기반 큐로 분리하고, 특정 사용자에게 집중되는 알림은 10분 단위로 집계하여 발송하도록 구현했습니다.</p>
+        <p>Google, Kakao, Apple 소셜 로그인 로직을 공통 구조로 통합하여 인증 기능의 확장성과 유지보수성을 개선했습니다.</p>
+        <div class="tags"><b>주요 기술적 과제</b> Notification Scheduling, Queue Processing, OAuth Integration</div>
       </div>
     </li>
     <li>
-      <div><h3>머더미스터리 제작</h3><div class="meta">2026.09 – / 기획·제작, AI 협업</div></div>
+      <div><h3>머더미스터리 제작</h3><div class="meta">2026.09 – 현재<br>개인 프로젝트 · 콘텐츠 기획 및 제작 · AI 협업</div></div>
       <div>
-        <p>7인용 「오늘도 한빛은 맑음」을 Claude와 함께 만들었습니다. 카드 112장을 단서카드 시트 하나로 관리하고, AI 플레이어 테스트 2회와 사람 테스트 1회를 돌렸습니다. AI는 규칙 빈틈을, 사람은 재미와 헷갈리는 지점을 보도록 검증 역할을 나눴습니다.</p>
-        <div class="tags">Claude, Google Docs·Sheets</div>
+        <p>7인용 추리 게임 「오늘도 한빛은 맑음」을 기획하고 제작했습니다.</p>
+        <p>112장의 단서 카드를 하나의 데이터 시트에서 관리하여 카드 정보와 설정 간 일관성을 유지할 수 있도록 구성했습니다.</p>
+        <p>Claude를 활용한 AI 플레이어 테스트 2회와 실제 플레이어 테스트 1회를 진행했습니다. AI 테스트에서는 규칙과 설정의 논리적 허점을 확인하고, 실제 플레이어 테스트에서는 게임의 재미와 진행 과정에서 발생하는 혼란을 검증했습니다.</p>
+        <div class="tags"><b>주요 역량</b> AI Collaboration, Context Management, Structured Data Management, Simulation-Based Validation</div>
       </div>
     </li>
   </ul>
 </section>
 
-<section aria-labelledby="facts-title">
-  <h2 id="facts-title">교육과 기술</h2>
-  <div class="facts">
-    <dl>
-      <dt>내일배움캠프 AI 활용 백엔드 아키텍처 심화</dt><dd>2026.02 – 2026.05, 팀장, 최종 우수상</dd>
-      <dt>항해99 8기 Java Spring</dt><dd>2022.07 – 2022.10, 감사상과 소통왕상</dd>
-      <dt>한국외국어대학교 언어인지과학과</dt><dd>2016.03 – 2022.08, 부전공 통계학</dd>
-      <dt>OPIc 영어</dt><dd>IH, 2025.12</dd>
-    </dl>
-    <dl>
-      <dt>언어</dt><dd>Java, C++, Python, TypeScript, JavaScript, Kotlin</dd>
-      <dt>프레임워크</dt><dd>Spring Boot, Spring Security, JPA, QueryDSL, jOOQ, Qt, React</dd>
-      <dt>데이터</dt><dd>PostgreSQL, MySQL, Redis, DynamoDB, Kafka</dd>
-      <dt>인프라와 관측</dt><dd>AWS, GCP, Docker, Jenkins, GitHub Actions, Prometheus, Grafana, K6</dd>
-    </dl>
-  </div>
+<section id="ai" aria-labelledby="ai-title">
+  <h2 id="ai-title">AI 활용 역량 <small>AI-Assisted Engineering</small></h2>
+  <p class="tools">Tools: Claude Code · Codex · GitHub Copilot</p>
+  <p class="lede prose">AI 개발 도구를 활용하여 개발 생산성을 높이고, 복잡한 프로젝트의 요구사항과 작업 맥락을 관리합니다.</p>
+  <dl class="ai">
+    <div><dt>AI-Assisted Development</dt><dd>기존 코드베이스 분석, 기술 조사, 코드 작성, 리팩터링 및 디버깅 과정에서 AI 개발 도구를 활용합니다.</dd></div>
+    <div><dt>Context Engineering</dt><dd>프로젝트의 요구사항, 코드 구조, 작업 지침 및 제약조건을 정리하여 AI가 일관된 맥락에서 작업할 수 있도록 구성합니다.</dd></div>
+    <div><dt>AI Workflow Design</dt><dd>복합적인 작업을 단계별로 분리하고, 작업 범위와 결과물의 검증 기준을 정의하여 AI와 협업합니다.</dd></div>
+    <div><dt>Testing &amp; Validation</dt><dd>AI가 생성한 결과물의 정확성과 요구사항 충족 여부를 검토하고, 테스트 및 실제 실행 결과를 바탕으로 검증합니다.</dd></div>
+    <div><dt>AI Simulation &amp; Human-in-the-Loop</dt><dd>AI를 활용한 시뮬레이션과 실제 사용자 테스트를 병행하여 논리적 오류, 예외 상황 및 사용성 문제를 검증합니다.</dd></div>
+  </dl>
+</section>
+
+<section id="skills" aria-labelledby="skills-title">
+  <h2 id="skills-title">기술 스택 <small>Technical Skills</small></h2>
+  <h3 class="minor">언어별 활용 경험</h3>
+  <table class="lang-table">
+    <thead><tr><th scope="col">언어</th><th scope="col">활용 경험</th></tr></thead>
+    <tbody>
+      <tr><td>Java</td><td>B2B SaaS 백엔드 개발 및 운영, MSA, 분산 시스템</td></tr>
+      <tr><td>C++</td><td>Qt 데스크톱 애플리케이션, 이미지 렌더링 엔진</td></tr>
+      <tr><td>Python</td><td>Lead Finder 데스크톱 애플리케이션 개발, 데이터 수집과 테스트 자동화</td></tr>
+      <tr><td>SQL</td><td>데이터 조회, 실행 계획 분석, 쿼리 및 인덱스 최적화</td></tr>
+      <tr><td>TypeScript / JavaScript</td><td>React 기반 관리자 웹 개발</td></tr>
+    </tbody>
+  </table>
+  <dl class="stack-grid">
+    <div><dt>Programming Languages</dt><dd>Java, C++, Python, SQL, TypeScript, JavaScript, Kotlin</dd></div>
+    <div><dt>Backend</dt><dd>Spring Boot, Spring Security, JPA, QueryDSL, jOOQ</dd></div>
+    <div><dt>Desktop &amp; Frontend</dt><dd>Qt, React</dd></div>
+    <div><dt>Database &amp; Messaging</dt><dd>PostgreSQL, MySQL, Redis, DynamoDB, Kafka</dd></div>
+    <div><dt>System Architecture</dt><dd>MSA, Event-Driven Architecture, Serverless, Distributed Lock, Outbox/Inbox</dd></div>
+    <div><dt>Cloud &amp; DevOps</dt><dd>AWS, GCP, Docker, Linux, Jenkins, GitHub Actions</dd></div>
+    <div><dt>Monitoring &amp; Testing</dt><dd>Prometheus, Grafana, k6</dd></div>
+    <div><dt>AI Development Tools</dt><dd>Claude Code, Codex, GitHub Copilot</dd></div>
+    <div><dt>AI Engineering Practices</dt><dd>Context Engineering, AI-Assisted Development, AI Workflow Design, Human-in-the-Loop</dd></div>
+  </dl>
+</section>
+
+<section id="education" aria-labelledby="edu-title">
+  <h2 id="edu-title">교육 및 수상 <small>Education &amp; Awards</small></h2>
+  <dl class="edu">
+    <div><dt>내일배움캠프 AI 활용 백엔드 아키텍처 심화</dt><dd>2026.02 – 2026.05<br>팀 리더 · 최종 프로젝트 우수상</dd></div>
+    <div><dt>항해99 8기 Java Spring</dt><dd>2022.07 – 2022.10<br>감사상 · 소통왕상</dd></div>
+    <div><dt>한국외국어대학교</dt><dd>2016.03 – 2022.08<br>언어인지과학과 · 통계학 부전공</dd></div>
+    <div><dt>어학</dt><dd>OPIc English IH · 2025.12</dd></div>
+  </dl>
 </section>
 
 <section class="download" aria-labelledby="dl-title">
-  <h2 id="dl-title">자세한 내용은 PDF로</h2>
-  <p>이력서·경력기술서 7쪽, 포트폴리오 10쪽. 2026년 10월 기준입니다.</p>
+  <h2 id="dl-title">Resume &amp; Portfolio</h2>
+  <p>상세 경력과 프로젝트별 기술적 의사결정, 구현 과정 및 개선 결과는 아래 문서에서 확인할 수 있습니다.</p>
+  <p class="docs">이력서 및 경력기술서 · 7페이지<br>포트폴리오 · 10페이지<br>문서 작성 기준: 2026년 10월</p>
   <div class="btns">
-    <a class="btn primary" href="career/resume.pdf">이력서·경력기술서 받기</a>
-    <a class="btn" href="career/portfolio.pdf">포트폴리오 받기</a>
+    <a class="btn primary" href="career/resume.pdf">이력서 및 경력기술서 다운로드</a>
+    <a class="btn" href="career/portfolio.pdf">포트폴리오 다운로드</a>
   </div>
 </section>
 </main>
 
 <footer>
-  <a href="mailto:hajh5447@gmail.com">hajh5447@gmail.com</a> / <a href="https://github.com/AnnieHa1002">GitHub</a> / <a href="https://dev-annieha.tistory.com">기술 블로그</a>
+  <h2 class="contact-title">Contact</h2>
+  <p><a href="mailto:hajh5447@gmail.com">hajh5447@gmail.com</a></p>
+  <p><a href="https://github.com/AnnieHa1002">GitHub</a> · <a href="https://dev-annieha.tistory.com">기술 블로그</a></p>
 </footer>
+
 
 </div>
 </body>
